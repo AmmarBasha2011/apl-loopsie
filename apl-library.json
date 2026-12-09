@@ -1,20 +1,20 @@
 {
-  "name": "loopsie",
-  "package": "loopsie",
-  "version": "1.0.0",
-  "title": "مكتبة loopsie — مكتبة loopsie للغة APL للغة APL",
-  "description": "مكتبة loopsie للغة APL. كلمات عربية للغة APL تلف حزمة loopsie.",
-  "entry": "loopsie_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "loopsie"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "loopsie"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-loopsie"
+ "name": "loopsie",
+ "package": "loopsie",
+ "version": "1.0.0",
+ "title": "مكتبة loopsie للغة APL",
+ "description": "مكتبة loopsie للغة APL. كلمات عربية للغة APL تلف حزمة loopsie.",
+ "entry": "loopsie_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "loopsie"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "loopsie"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-loopsie"
 }
